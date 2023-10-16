@@ -1,4 +1,4 @@
-Disclaimer: This is example software documentation and help content on GitHub Wiki for Indah Wulandari's technical writing portfolio. I am not affiliated with Snapseed in any way. This is for example purposes only. Content in this guide may be incorrect or outdated.
+Disclaimer: This is example software documentation and help content on GitHub Wiki for technical writing portfolio. I am not affiliated with Snapseed in any way. This is for example purposes only. Content in this guide may be incorrect or outdated.
 
 # **Snapseed: A Quick Start Guide**
 
@@ -34,6 +34,4 @@ Healing is the feature on Snapseed that can remove unwanted objects by touching 
 ![Snapseed1](https://github.com/indahwulaan/contohwikipage/assets/146847558/ff9eb4cb-c9ea-4af3-ba36-03af7928fe43)
 
 
-
-If there are some mistake on this document, please reach out at this email [click this](mailto:wulandari.indah95@gmail.com)
 
