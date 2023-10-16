@@ -3,7 +3,7 @@ Disclaimer: This is example software documentation and help content on GitHub Wi
 # **Snapseed: A quick Start Guide**
 
 # Table of Content
-1. [What is Snapseed?](#Heading-1)
+1. [What is Snapseed?](#What-is-Snapseed-and-what-is-used-for?)
 2. [How to tune images?](#Topic-2)
 3. [How to remove object?](#Topic-3)
 
