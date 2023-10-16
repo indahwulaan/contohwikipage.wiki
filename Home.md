@@ -1,6 +1,6 @@
 Disclaimer: This is example software documentation and help content on GitHub Wiki for Indah Wulandari's technical writing portfolio. I am not affiliated with Snapseed in any way. This is for example purposes only. Content in this guide may be incorrect or outdated.
 
-# **Snapseed: A quick Start Guide**
+# **Snapseed: A Quick Start Guide**
 
 # Table of Content
 1. [What is Snapseed?](#What-is-Snapseed-and-what-is-used-for?)
