@@ -4,13 +4,14 @@ Disclaimer: This is example software documentation and help content on GitHub Wi
 
 # Table of Content
 1. [What is Snapseed?](#What-is-Snapseed-and-what-is-used-for?)
-2. [How to tune images?](#Topic-2)
+2. [How to tune an images?](#How-to-tune-an-images?)
 3. [How to remove object?](#Topic-3)
 
 
 # What is Snapseed and what is used for?
 Snapseed is one of the photo editing applications that people use the most and can be downloaded on Google Playstore. 
-## What is tune up images?
+
+## How to tune an images?
 Tune image contains tools for adjusting basic lighting in photos. Starting from brightness, saturation, contrast, to warmth. This feature can be used to further adjust your tastes if the filters or automatic settings are deemed insufficient.
 These are the basic elements to tune an image.
 
