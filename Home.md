@@ -18,7 +18,7 @@ These are the basic elements to tune an image.
 |Name|Description|
 ---|---
 |Brightness|to lighten or darken a photo|
-|Contrast|The difference between light and dark pixels|
+|Contrast|to difference between light and dark pixels|
 |Saturation|to adjust the brightness level of a color to make it appear brighter or less bright|
 |Ambiance|to control the light balance in the photo|
 |Highlight|to brighten dark areas and make colors slightly faded in photos|
