@@ -1,19 +1,31 @@
-Welcome to the contohwikipage wiki!
+Disclaimer: This is example software documentation and help content on GitHub Wiki for Indah Wulandari's technical writing portfolio. I am not affiliated with Snapseed in any way. This is for example purposes only. Content in this guide may be incorrect or outdated.
+
+# **Tune up Photos on Snapseed: A quick Start Guide**
 
 # Table of Content
-1. [Topic 1](#Heading-1)
-2. [Topic 2](#Topic-2)
-3. [Topic 3](#Topic-3)
+1. [What is Snapseed?](#Heading-1)
+2. [How to tune images?](#Topic-2)
+3. [How to remove object?](#Topic-3)
 
 
-# Heading 1
-## Heading 2
-### Heading 3
+# What is Snapseed and what is used for?
+Snapseed is one of the photo editing applications that people use the most and can be downloaded on Google Playstore. 
+## What is tune up images?
+Tune image contains tools for adjusting basic lighting in photos. Starting from brightness, saturation, contrast, to warmth. This feature can be used to further adjust your tastes if the filters or automatic settings are deemed insufficient.
+These are the basic elements to tune a photo
 
 |Name|Description|
 ---|---
-|A|The first alphabet|
-|B|The second alphabet
+|Brightness|to lighten or darken a photo|
+|Contrast|The difference between light and dark pixels|
+|Saturation|to adjust the brightness level of a color to make it appear brighter or less bright|
+|Ambiance|to control the light balance in the photo|
+|Highlight|to brighten dark areas and make colors slightly faded in photos|
+|Shadow|to reduce or reduce shadows in photos|
+|Warmth|to regulate temperature balance|
+
+### How to Tune a image on Snapseed?
+Healing is the feature on Snapseed that can remove unwanted objects by touching the object you want to remove. However, you have to be careful when using it because the details in the photo can appear to be the result of manipulation.That way, the photo you edit will clearly be less natural so you have to be really careful in the editing process.
 
 ![a](https://github.com/indahwulaan/contohwikipage/assets/146847558/4849bebd-24e0-4854-b53a-de7de7e334a6)
 
