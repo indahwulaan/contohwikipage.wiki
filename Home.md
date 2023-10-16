@@ -1,6 +1,6 @@
 Disclaimer: This is example software documentation and help content on GitHub Wiki for Indah Wulandari's technical writing portfolio. I am not affiliated with Snapseed in any way. This is for example purposes only. Content in this guide may be incorrect or outdated.
 
-# **Tune up Photos on Snapseed: A quick Start Guide**
+# **Snapseed: A quick Start Guide**
 
 # Table of Content
 1. [What is Snapseed?](#Heading-1)
@@ -12,7 +12,7 @@ Disclaimer: This is example software documentation and help content on GitHub Wi
 Snapseed is one of the photo editing applications that people use the most and can be downloaded on Google Playstore. 
 ## What is tune up images?
 Tune image contains tools for adjusting basic lighting in photos. Starting from brightness, saturation, contrast, to warmth. This feature can be used to further adjust your tastes if the filters or automatic settings are deemed insufficient.
-These are the basic elements to tune a photo
+These are the basic elements to tune an image.
 
 |Name|Description|
 ---|---
@@ -24,16 +24,15 @@ These are the basic elements to tune a photo
 |Shadow|to reduce or reduce shadows in photos|
 |Warmth|to regulate temperature balance|
 
-### How to Tune a image on Snapseed?
+To Tune an image, you just have to increase or decrease the value as desired like this example
+![Snapseed](https://github.com/indahwulaan/contohwikipage/assets/146847558/96de04ec-7032-4b27-8aae-569c51df3663)
+
+### How to Remove an unwanted objects on image?
 Healing is the feature on Snapseed that can remove unwanted objects by touching the object you want to remove. However, you have to be careful when using it because the details in the photo can appear to be the result of manipulation.That way, the photo you edit will clearly be less natural so you have to be really careful in the editing process.
 
-![a](https://github.com/indahwulaan/contohwikipage/assets/146847558/4849bebd-24e0-4854-b53a-de7de7e334a6)
-
-[click this](mailto:indahwulan5@gmail.com)
+![Snapseed1](https://github.com/indahwulaan/contohwikipage/assets/146847558/ff9eb4cb-c9ea-4af3-ba36-03af7928fe43)
 
 
-<div align="left">
-<a href="https://www.youtube.com/watch?v=8EXmKPvR8I0">
-<img src="https://img.youtube.com/vi/8EXmKPvR8I0/o.jpg"style="width:100%;">
-</a>
-</div>
+
+If there is a mistake on this document, please reach out at this email [click this](mailto:indahwulan5@gmail.com)
+
